@@ -20,7 +20,7 @@ Exploratory pharmacovigilance analysis of FDA adverse-event reports for three di
 ## What the notebook does
 
 1. **Ingest** – pages through the openFDA REST API month by month, with retry/rate-limit handling and respect for the API's skip limit.
-2. **Clean** – flattens nested JSON into one row per report, parses dates, converts types, de-duplicates on (drug, report ID), and profiles missing data.
+2. **Clean** – flattens nested JSON into one row per report parses dates, converts types, de-duplicates on (drug, report ID), and profiles missing data.
 3. **Analyse**
    - serious-report proportions with Wilson confidence intervals and a chi-square test
    - yearly and monthly reporting trends and year-over-year growth
